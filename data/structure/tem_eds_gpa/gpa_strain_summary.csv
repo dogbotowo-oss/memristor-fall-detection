@@ -1,0 +1,4 @@
+component,orientation,width_px,height_px,valid_pixels,valid_area_pct,mean_pct,rms_pct,sd_pct,p1_pct,p99_pct
+eyy,out_of_plane,782,489,348848,91.23,-0.000000,1.27438,1.27438,-3.5853,2.7845
+exx,in_plane,782,489,348848,91.23,0.000000,1.44459,1.44459,-3.2647,4.5923
+exy,shear,782,489,348848,91.23,0.000000,1.34073,1.34073,-3.6465,1.9690

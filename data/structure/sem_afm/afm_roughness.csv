@@ -1,0 +1,2 @@
+source_scan,parent_scan_um,crop_field_um,crop_x_px,crop_y_px,crop_w_px,crop_h_px,Sa_nm,Sq_nm,min_nm,max_nm
+afm_raw_scan.jpk,20.0,5.0,52,158,64,64,3.4775,6.1810,-11.7270,80.2589

@@ -1,0 +1,4 @@
+model,seed_11_ba_pct,seed_23_ba_pct,seed_42_ba_pct,mean_ba_pct,sd_ba_pct
+no_snn,63.458249,,,63.46,
+binary_hrs_lrs,80.749655,76.682338,77.238268,78.22,2.21
+full_precision,86.218405,82.575601,82.874883,83.89,2.02

@@ -1,0 +1,4 @@
+noise_type,psnr_threshold_dB,noise_level_pct
+Gaussian,30.0,10.817
+Salt-and-pepper,30.0,0.381
+Poisson,30.0,2.159

@@ -1,0 +1,5 @@
+metric,no_snn_mean_pct,no_snn_sd_pct,full_precision_snn_mean_pct,full_precision_snn_sd_pct
+Accuracy,63.66,11.73,86.40,9.62
+Balanced Accuracy,63.46,11.42,86.22,9.91
+ADL specificity,79.80,14.14,86.83,7.36
+Fall recall,47.12,23.11,85.61,15.11

@@ -1,0 +1,5 @@
+model,seed,actual_class,predicted_adl,predicted_fall,row_total
+full_precision,11,ADL,70,11,81
+full_precision,11,Fall,11,68,79
+binary_hrs_lrs,11,ADL,70,11,81
+binary_hrs_lrs,11,Fall,18,61,79
